@@ -1,0 +1,11 @@
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.mp4

@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>VoiceScript AI | Speech to Text</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        #detected-language {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 6px 12px;
+            background: #e0e7ff;
+            color: #4338ca;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        #detected-language:empty {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="brand">
+            <h2>Speech to Text<span> AI</span></h2>
+        </div>
+
+        
+
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+
+            <h1>Turn your voice into text</h1>
+
+            <p>
+                Speak in Hindi or English and automatically
+                convert your speech into English text.
+            </p>
+
+        </section>
+
+        <section class="card">
+
+            <div class="section-header">
+
+                <h2>Live Transcription</h2>
+
+                <span id="status" class="status">
+                    Ready
+                </span>
+
+            </div>
+
+            <div class="recording-area">
+
+                <h2 id="timer">00:00</h2>
+
+                <p id="recording-message">
+                    Click Start Recording to begin
+                </p>
+
+                <div class="button-group">
+
+                    <button id="start-btn"
+                        class="btn primary">
+                        Start Recording
+                    </button>
+
+                    <button id="stop-btn"
+                        class="btn danger" disabled>
+                        Stop Recording
+                    </button>
+
+                </div>
+
+                <span id="detected-language"></span>
+
+            </div>
+
+            <label for="transcription">
+                Transcription
+            </label>
+
+            <textarea id="transcription"
+                placeholder="Your transcribed text will appear here..."></textarea>
+
+            <div class="actions">
+
+                <button id="save-btn"
+                    class="btn primary" disabled>
+                    Save Transcription
+                </button>
+
+                <button id="copy-btn"
+                    class="btn secondary">
+                    Copy
+                </button>
+
+                <button id="clear-btn"
+                    class="btn secondary">
+                    Clear
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <div class="section-header">
+
+                <h2>Transcription History</h2>
+
+                <span id="record-count">
+                    0 records
+                </span>
+
+            </div>
+
+            <input type="search"
+                id="search"
+                placeholder="Search transcriptions...">
+
+            <div id="history">
+
+                <p class="empty-message">
+                    No transcriptions saved yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Speech Recognition
+    </footer>
+
+    <div id="toast"
+        role="status"
+        aria-live="polite">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
