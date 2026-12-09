@@ -36,9 +36,6 @@ search and delete transcriptions using a MySQL database.
 | Speech Recognition | Faster Whisper |
 | AI Model | Whisper Base |
 | Database | MySQL |
-| ORM | SQLAlchemy |
-| Database Connector | PyMySQL |
-| Web Server | Uvicorn |
 | Version Control | Git and GitHub |
 
 ## System Architecture
